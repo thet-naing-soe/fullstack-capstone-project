@@ -1,19 +1,19 @@
 /* Task 1: Style the body */
 body {
-    /* insert code here */
+    font-family: Montserrat, sans-serif; min-height: 100vh; display: flex; align-items: center; justify-content: center;
 }
 
 /* Task 2: Create a pseudo-element for the background and blur */
 body::before {
-    /* insert code here */
+    content: ""; position: fixed; inset: 0; background: linear-gradient(135deg, #a8edea, #fed6e3); filter: blur(8px); z-index: -1;
 }
 
 /* Task 3: Style the content area */
 .content {
-    /* insert code here */
+    padding: 2rem; text-align: center;
 }
 
 /* Task 4: Add styles for headings, paragraphs, and buttons */
 h1, h2, .lead, .btn-primary {
-    /* insert code here */
+    margin-bottom: 1.5rem;
 }
