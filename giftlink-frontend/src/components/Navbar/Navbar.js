@@ -30,7 +30,7 @@ export default function Navbar() {
         <li className="nav-item"><Link className="nav-link" to="/app/search">Search</Link></li>
         {isLoggedIn ? (
           <>
-            <li className="nav-item"><span className="nav-link">{userName}</span></li>
+            <li className="nav-item"><Link className="nav-link" to="/app/profile">{userName}</Link></li>
             <li className="nav-item"><button className="btn btn-link nav-link" onClick={handleLogout}>Logout</button></li>
           </>
         ) : (
