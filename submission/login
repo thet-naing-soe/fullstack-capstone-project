@@ -1,0 +1,2 @@
+$ curl -X POST http://localhost:3060/api/auth/login -H "Content-Type: application/json" -d '{"email":"test1798267752@example.com","password":"testpass123"}'
+{"userName":"Test","userEmail":"test1798267752@example.com"}
